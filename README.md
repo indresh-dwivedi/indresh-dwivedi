@@ -40,7 +40,7 @@ class IndreshDwivedi {
             backend: ["Node.js", "Express.js", "REST APIs", "JWT"],
             database: ["MongoDB", "PostgreSQL", "SQL", "MySQL"],
             ai: ["Python", "RAG", "LLMs", "Gen AI"],
-            tools: ["Git", "GitHub", "Postman"]
+            tools: ["Git", "GitHub", "Postman", "Docker", "AWS"]
         };
     }
 
